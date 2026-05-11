@@ -1,0 +1,74 @@
+:root {
+  --cream: #f6f0e3;
+  --paper: #fffaf2;
+  --ink: #203334;
+  --ink-soft: #60706d;
+  --fern: #2f5c4c;
+  --fern-soft: #89b09c;
+  --gold: #cb9b42;
+  --brick: #bf6d52;
+  --sky: #7ba5b8;
+  --line: rgba(32, 51, 52, 0.12);
+  --shadow: rgba(74, 58, 30, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe Print', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(203, 155, 66, 0.2) 0%, transparent 24%),
+    radial-gradient(circle at bottom right, rgba(123, 165, 184, 0.2) 0%, transparent 26%),
+    linear-gradient(180deg, #fbf7ee 0%, #f5ecdc 52%, #efe3d1 100%);
+}
+
+body,
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+dt,
+ul,
+ol,
+fieldset {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
